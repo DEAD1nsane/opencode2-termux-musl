@@ -210,15 +210,15 @@
         "900": "#e06400"
       },
       "yellow": {
-        "100": "#F0BF00",
-        "200": "#F0BF00",
-        "300": "#F0BF00",
-        "400": "#F0BF00",
-        "500": "#F0BF00",
-        "600": "#F0BF00",
-        "700": "#F0BF00",
-        "800": "#F0BF00",
-        "900": "#F0BF00"
+        "100": "#D4A800",
+        "200": "#D4A800",
+        "300": "#D4A800",
+        "400": "#D4A800",
+        "500": "#D4A800",
+        "600": "#D4A800",
+        "700": "#D4A800",
+        "800": "#D4A800",
+        "900": "#D4A800"
       },
       "green": {
         "100": "#00a338",
@@ -287,18 +287,18 @@
       "violet"
     ],
     "text": {
-      "base": "#1a1a1a",
+      "base": "#000000",
       "muted": "#666666",
       "action": {
         "primary": {
-          "base": "#1a1a1a",
+          "base": "#000000",
           "$disabled": "#8a8a8a",
-          "$focused": "#1a1a1a",
-          "$selected": "#1a1a1a"
+          "$focused": "#000000",
+          "$selected": "#000000"
         },
         "secondary": {
           "base": "#666666",
-          "$hovered": "#1a1a1a"
+          "$hovered": "#000000"
         },
         "destructive": {
           "base": "#ffffff",
@@ -306,7 +306,7 @@
         }
       },
       "formfield": {
-        "base": "#1a1a1a",
+        "base": "#000000",
         "$hovered": "#1FA2FF",
         "$focused": "#1FA2FF",
         "$pressed": "#1FA2FF",
@@ -315,10 +315,10 @@
       },
       "feedback": {
         "error": {
-          "base": "#F0BF00"
+          "base": "#D4A800"
         },
         "warning": {
-          "base": "#F0BF00"
+          "base": "#D4A800"
         },
         "success": {
           "base": "#00a844"
@@ -328,8 +328,8 @@
         }
       },
       "added": "#00a338",
-      "removed": "#F0BF00",
-      "context": "#1a1a1a",
+      "removed": "#D4A800",
+      "context": "#000000",
       "hunkHeader": "#8a8a8a"
     },
     "background": {
@@ -379,13 +379,13 @@
       "base": "#d0d0d0"
     },
     "scrollbar": {
-      "base": "#1a1a1a"
+      "base": "#000000"
     },
     "diff": {
       "text": {
         "added": "#00a338",
         "removed": "#ee001c",
-        "context": "#1a1a1a",
+        "context": "#000000",
         "hunkHeader": "#8a8a8a"
       },
       "background": {
@@ -409,32 +409,32 @@
       "comment": "#8a8a8a",
       "keyword": "#ff2d95",
       "function": "#0099ff",
-      "variable": "#1a1a1a",
+      "variable": "#000000",
       "string": "#00e676",
-      "number": "#ffb300",
+      "number": "#E09D00",
       "type": "#bf5af2",
       "operator": "#00e5ff",
       "punctuation": "#666666"
     },
     "markdown": {
-      "text": "#1a1a1a",
-      "heading": "#1a1a1a",
+      "text": "#000000",
+      "heading": "#000000",
       "link": "#00819c",
       "linkText": "#666666",
       "code": "#ee001c",
       "blockQuote": "#8a8a8a",
-      "emphasis": "#1a1a1a",
-      "strong": "#1a1a1a",
+      "emphasis": "#000000",
+      "strong": "#000000",
       "horizontalRule": "#d0d0d0",
-      "listItem": "#1a1a1a",
-      "listEnumeration": "#1a1a1a",
-      "image": "#1a1a1a",
+      "listItem": "#000000",
+      "listEnumeration": "#000000",
+      "image": "#000000",
       "imageText": "#666666",
-      "codeBlock": "#1a1a1a"
+      "codeBlock": "#000000"
     },
     "highlight": {
       "added": "#00a338",
-      "removed": "#F0BF00"
+      "removed": "#D4A800"
     },
     "lineNumber": {
       "text": "#666666",

@@ -294,18 +294,18 @@
       "violet"
     ],
     "text": {
-      "base": "#1a1a1a",
+      "base": "#000000",
       "muted": "#666666",
       "action": {
         "primary": {
-          "base": "#1a1a1a",
+          "base": "#000000",
           "$disabled": "#8a8a8a",
-          "$focused": "#1a1a1a",
-          "$selected": "#1a1a1a"
+          "$focused": "#000000",
+          "$selected": "#000000"
         },
         "secondary": {
           "base": "#666666",
-          "$hovered": "#1a1a1a"
+          "$hovered": "#000000"
         },
         "destructive": {
           "base": "#ee001c",
@@ -313,7 +313,7 @@
         }
       },
       "formfield": {
-        "base": "#1a1a1a",
+        "base": "#000000",
         "$hovered": "#ee001c",
         "$focused": "#ee001c",
         "$pressed": "#ee001c",
@@ -331,12 +331,12 @@
           "base": "#F0BF00"
         },
         "info": {
-          "base": "#1a1a1a"
+          "base": "#000000"
         }
       },
       "added": "#00a338",
       "removed": "#ee001c",
-      "context": "#1a1a1a",
+      "context": "#000000",
       "hunkHeader": "#8a8a8a"
     },
     "background": {
@@ -386,13 +386,13 @@
       "base": "#d0d0d0"
     },
     "scrollbar": {
-      "base": "#1a1a1a"
+      "base": "#000000"
     },
     "diff": {
       "text": {
         "added": "#00a338",
         "removed": "#ee001c",
-        "context": "#1a1a1a",
+        "context": "#000000",
         "hunkHeader": "#8a8a8a"
       },
       "background": {
@@ -415,29 +415,29 @@
     "syntax": {
       "comment": "#8a8a8a",
       "keyword": "#ee001c",
-      "function": "#1a1a1a",
+      "function": "#000000",
       "variable": "#666666",
       "string": "#ee001c",
-      "number": "#1a1a1a",
+      "number": "#000000",
       "type": "#ee001c",
       "operator": "#666666",
       "punctuation": "#666666"
     },
     "markdown": {
-      "text": "#1a1a1a",
+      "text": "#000000",
       "heading": "#ee001c",
       "link": "#ee001c",
       "linkText": "#ee001c",
       "code": "#F0BF00",
       "blockQuote": "#E75566",
       "emphasis": "#ee001c",
-      "strong": "#1a1a1a",
+      "strong": "#000000",
       "horizontalRule": "#d0d0d0",
       "listItem": "#ee001c",
       "listEnumeration": "#ee001c",
       "image": "#ee001c",
       "imageText": "#ee001c",
-      "codeBlock": "#1a1a1a"
+      "codeBlock": "#000000"
     },
     "highlight": {
       "added": "#00a338",
