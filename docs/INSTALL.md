@@ -79,7 +79,7 @@ OS night mode unprivileged (`settings`/`cmd uimode` both throw
 
 ```sh
 sh scripts/theme-sync.sh --status       # show current vs computed mode
-sh scripts/theme-sync.sh                # apply (light 07:00–19:00, dark otherwise)
+sh scripts/theme-sync.sh                # apply (light 06:00–18:00, dark otherwise)
 sh scripts/theme-sync.sh --light-start=06:30 --light-end=18:30
 ```
 
@@ -89,7 +89,7 @@ match (white `#ffffff` by day, black `#000000` by night, `termux-reload-settings
 run automatically) so the resize gap behind the TUI is the same color — no
 black flash in light mode. Opt out with `--no-termux` (`THEME_SYNC_TERMUX=0`).
 Takes effect on next TUI launch (Termux colors apply immediately). Unattended sync every 15min (job id 7803, clear of
-the auto-update job 7802 — 15min is Android's minimum job period, so the flip lands within ~15min after 07:00/19:00, never exactly on it):
+the auto-update job 7802 — 15min is Android's minimum job period, so the flip lands within ~15min after 06:00/18:00, never exactly on it):
 
 ```sh
 termux-job-scheduler --job-id 7803 --period-ms 900000 \

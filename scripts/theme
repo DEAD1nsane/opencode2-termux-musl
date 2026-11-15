@@ -9,7 +9,7 @@
 #   2. a quiet one-line summary instead of theme-sync.sh's verbose report.
 #
 # Why the scheduler has to be cancelled: theme-sync.sh registers an Android job
-# (id 7803, every 15 min) that rewrites cli.json theme.mode on a 07:00-19:00
+# (id 7803, every 15 min) that rewrites cli.json theme.mode on a 06:00-18:00
 # clock. That job wins over anything set by hand in the TUI - switch to light,
 # wait 15 minutes, and the scheduler puts you back in dark. "theme light|dark"
 # cancels the job first, so a manual choice sticks. "theme auto" puts it back.
@@ -20,7 +20,7 @@
 #   theme dark         force dark
 #   theme termux light only the Termux terminal palette (opencode theme untouched)
 #   theme termux dark  only the Termux terminal palette (opencode theme untouched)
-#   theme auto         restore the time-based auto scheduler (light 07:00-19:00)
+#   theme auto         restore the time-based auto scheduler (light 06:00-18:00)
 #   theme status       one-glance summary
 #   theme status -v    verbose (theme-sync.sh's own report)
 #
@@ -57,8 +57,8 @@ CFG="${XDG_CONFIG_HOME:-$HOME/.config}/opencode/cli.json"
 
 JOB_ID=7803
 JOB_PERIOD=900000
-LIGHT_START="${THEME_SYNC_LIGHT_START:-07:00}"
-LIGHT_END="${THEME_SYNC_LIGHT_END:-19:00}"
+LIGHT_START="${THEME_SYNC_LIGHT_START:-06:00}"
+LIGHT_END="${THEME_SYNC_LIGHT_END:-18:00}"
 
 job_active() {
   termux-job-scheduler --pending 2>/dev/null | grep -q "Pending Job $JOB_ID:"

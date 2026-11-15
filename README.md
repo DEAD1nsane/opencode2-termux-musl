@@ -151,7 +151,7 @@ theme light          # force light: opencode theme + white Termux background
 theme dark           # force dark
 theme termux light   # only the Termux terminal background, opencode theme untouched
 theme termux dark    # same, back to black
-theme auto           # hand control back to the 07:00-19:00 scheduler
+theme auto           # hand control back to the 06:00-18:00 scheduler
 theme status         # one-glance summary (theme status -v for the full report)
 ```
 
@@ -161,9 +161,9 @@ The full ANSI palette swap needs `~/.termux/colors-light.properties` and `~/.ter
 
 ### Light/dark auto-switch (optional)
 
-`theme.mode: system` follows the terminal background (OSC 11), not Android day/night, so on Termux it never auto-switches. `scripts/theme-sync.sh` does time-based switching instead: light 07:00-19:00, dark otherwise. Theme name is preserved, only `mode` is rewritten.
+`theme.mode: system` follows the terminal background (OSC 11), not Android day/night, so on Termux it never auto-switches. `scripts/theme-sync.sh` does time-based switching instead: light 06:00-18:00, dark otherwise. Theme name is preserved, only `mode` is rewritten.
 
-What it flips together at 07:00 / 19:00:
+What it flips together at 06:00 / 18:00:
 
 - OpenCode `cli.json` `theme.mode` light/dark
 - Termux `~/.termux/colors.properties` background white `#ffffff` by day / black `#000000` by night (plus matching foreground), so no black flash behind the TUI

@@ -9,7 +9,7 @@
 # "dark" works because it bypasses terminal detection entirely.
 #
 # What it does: sets theme.mode in ~/.config/opencode/cli.json to "light"
-# between LIGHT_START (default 07:00) and LIGHT_END (default 19:00) local
+# between LIGHT_START (default 06:00) and LIGHT_END (default 18:00) local
 # time, otherwise "dark". Theme NAME is preserved; only "mode" is rewritten
 # (with a .bak-theme-sync backup on change). It ALSO flips the Termux
 # terminal background in ~/.termux/colors.properties to match (white by day,
@@ -52,7 +52,7 @@
 #   sh scripts/theme-sync.sh --no-palette    # background/foreground only, keep the ANSI colors
 #
 # Env knobs:
-#   THEME_SYNC_LIGHT_START=07:00  THEME_SYNC_LIGHT_END=19:00
+#   THEME_SYNC_LIGHT_START=06:00  THEME_SYNC_LIGHT_END=18:00
 #   THEME_SYNC_CONFIG=/path/to/cli.json  (default ~/.config/opencode/cli.json)
 #   THEME_SYNC_NOTIFY=1  (fire a termux-notification on change)
 #   THEME_SYNC_TERMUX=1|0  (default 1 — also flip Termux background)
@@ -83,8 +83,8 @@
 
 set -e
 
-LIGHT_START="${THEME_SYNC_LIGHT_START:-07:00}"
-LIGHT_END="${THEME_SYNC_LIGHT_END:-19:00}"
+LIGHT_START="${THEME_SYNC_LIGHT_START:-06:00}"
+LIGHT_END="${THEME_SYNC_LIGHT_END:-18:00}"
 CFG="${THEME_SYNC_CONFIG:-${XDG_CONFIG_HOME:-$HOME/.config}/opencode/cli.json}"
 NOTIFY="${THEME_SYNC_NOTIFY:-1}"
 DO_TERMUX="${THEME_SYNC_TERMUX:-1}"
@@ -171,7 +171,7 @@ else
   if [ "$start" -le "$end" ]; then
     if [ "$now" -ge "$start" ] && [ "$now" -lt "$end" ]; then WANT="light"; else WANT="dark"; fi
   else
-    # overnight window (e.g. 19:00-07:00)
+    # overnight window (e.g. 18:00-06:00)
     if [ "$now" -ge "$start" ] || [ "$now" -lt "$end" ]; then WANT="light"; else WANT="dark"; fi
   fi
 fi
