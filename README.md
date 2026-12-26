@@ -1,5 +1,7 @@
 ## opencode2-termux-musl
 
+> **Note (2026-12-26):** OpenCode v2 is now in Termux mainline — `pkg install opencode` (2.6.7 in `termux-main` at time of writing). That stock package is a Bun/bionic build (`Depends: bun, libc++, ripgrep`, no glibc) and does not ship this repo's musl wrapper, Python DNS proxy/watchdog, themes, or auto-update scripts. For a plain install, prefer `pkg install opencode`. Use this repo only if you want the musl build and its extras below. Both installs use `$PREFIX/bin/opencode`, so they overwrite each other.
+
 Run **OpenCode v2** on Termux (Android) as a native musl binary — installed as plain `opencode`, exactly like on every other platform.
 
 OpenCode v2 is the official stable line: Node.js runtime, ships via npm (`@opencode/cli`), with matching `v2.x` GitHub tags. Upstream docs: [opencode.ai/v2](https://opencode.ai/v2/docs/).
